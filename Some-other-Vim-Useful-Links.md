@@ -1,0 +1,2 @@
+- [DuckDuckGo Vim Cheatsheet](https://duckduckgo.com/?q=vim+cheat+sheet&t=ffab&ia=cheatsheet&iax=1) ([GitHub Repo](https://github.com/duckduckgo/zeroclickinfo-goodies/blob/master/share/goodie/cheat_sheets/json/vim.json))
+- [CIA Vim Cheatsheet via Wikileaks](https://wikileaks.org/ciav7p1/cms/files/vim-shortcuts_1280x800.png)
